@@ -1,3 +1,13 @@
 .venv/
 __pycache__/
 run_log.txt
+
+# Secrets - never push these
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.p8
+*.pem
+config_local.json
