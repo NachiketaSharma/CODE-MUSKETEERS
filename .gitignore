@@ -1,13 +1,11 @@
+﻿.env
+mcp_server/.env
 .venv/
+venv/
+mcp_server/.venv/
 __pycache__/
-run_log.txt
-
-# Secrets - never push these
-.env
-.env.*
-*.pem
-*.key
-*.p12
-*.p8
-*.pem
-config_local.json
+*.pyc
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
+ai-scaffold-review/

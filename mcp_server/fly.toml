@@ -1,0 +1,17 @@
+app = "signbridge-mcp-server"
+primary_region = "iad"
+
+[build]
+
+[env]
+  PORT = "8000"
+  MCP_TRANSPORT = "http"
+  GEMINI_MODEL = "gemini-flash-latest"
+  # GEMINI_API_KEY is NOT set here — use `fly secrets set GEMINI_API_KEY=...` instead.
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1

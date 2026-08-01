@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: signbridge-mcp-server
+    runtime: python
+    plan: free
+    rootDir: mcp_server
+    buildCommand: pip install -r requirements.txt
+    startCommand: python server.py
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false          # you'll paste the real value in Render's dashboard, never in this file
+      - key: GEMINI_MODEL
+        value: gemini-flash-latest
+      - key: MCP_TRANSPORT
+        value: http
+      - key: PORT
+        value: 8000
